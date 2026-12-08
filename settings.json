@@ -7,7 +7,6 @@
   },
   "server": {
     "ip": "mcgraw-sdn.tun.ply.gg",
-    "port":,
     "version": "1.20.1",
     "try-creative": false
   },
